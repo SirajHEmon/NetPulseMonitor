@@ -1,0 +1,5 @@
+# NetPulse Monitor
+User-agent: *
+Allow: /
+
+Sitemap: /sitemap.xml

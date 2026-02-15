@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>NetPulse Monitor — Real-time Internet Uptime & Speed Dashboard</title>
+    <meta name="title" content="NetPulse Monitor — Real-time Internet Uptime & Speed Dashboard" />
+    <meta name="description" content="Monitor your internet connection in real-time. Track uptime, latency, speed tests, and outages with a beautiful dark-themed dashboard. Lightweight, local-first, and privacy-friendly." />
+    <meta name="keywords" content="internet monitor, uptime monitor, network monitor, ping monitor, speed test, latency tracker, internet downtime, connection quality, internet health dashboard, real-time monitoring" />
+    <meta name="author" content="NetPulse Monitor" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0a0e1a" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NetPulse Monitor — Real-time Internet Health Dashboard" />
+    <meta property="og:description" content="Track your internet uptime, latency, speed, and outages in real-time with a stunning dark-themed dashboard. Free, open-source, and runs locally." />
+    <meta property="og:image" content="/og-preview.png" />
+    <meta property="og:site_name" content="NetPulse Monitor" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NetPulse Monitor — Real-time Internet Health Dashboard" />
+    <meta name="twitter:description" content="Track your internet uptime, latency, speed, and outages in real-time with a stunning dark-themed dashboard." />
+    <meta name="twitter:image" content="/og-preview.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="/" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "NetPulse Monitor",
+      "alternateName": "NetPulse Internet Uptime Monitor",
+      "description": "A real-time internet health dashboard that monitors uptime, latency, speed, and outages. Lightweight, local-first, and privacy-friendly.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Real-time uptime monitoring",
+        "Ping latency tracking",
+        "Internet speed tests",
+        "Outage detection and logging",
+        "Filterable activity timeline",
+        "Session tracking with export",
+        "Browser notifications for outages",
+        "Local-first data storage"
+      ]
+    }
+    </script>
+
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body>
+    <!-- SEO-friendly noscript fallback -->
+    <noscript>
+      <div style="padding: 2rem; text-align: center; color: #f1f5f9; background: #0a0e1a; min-height: 100vh; font-family: system-ui, sans-serif;">
+        <h1>NetPulse Monitor</h1>
+        <p>A real-time internet health dashboard that monitors uptime, latency, speed tests, and outages.</p>
+        <p>Please enable JavaScript to use this application.</p>
+        <h2>Features</h2>
+        <ul style="list-style: none; padding: 0;">
+          <li>📡 Real-time connection status monitoring</li>
+          <li>📈 Ping latency tracking with live charts</li>
+          <li>⚡ Internet speed tests (download, upload, ping)</li>
+          <li>🔴 Automatic outage detection and logging</li>
+          <li>📊 Filterable activity timeline (5min to 7 days)</li>
+          <li>💾 Session tracking with data export</li>
+          <li>🔔 Browser notifications for outages</li>
+        </ul>
+      </div>
+    </noscript>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
